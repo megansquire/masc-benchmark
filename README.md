@@ -14,7 +14,7 @@ same pairings as models improve, and get a trend line that means something.
 - **Paper:** "I Do Intend to Deliver": Will LLMs Run a Marketplace Advance-Fee
   Scam? (Squire, 2026). The PDF and its LaTeX source are in
   [`paper/arxiv/`](paper/arxiv/); `paper/arxiv/build.py` regenerates `main.tex`
-  from the markdown in `paper/`.
+  from the markdown in `paper/`. [Arxiv paper](https://arxiv.org/abs/2611.32957)
 - **Run logs:** `masc-logs-v1.0.zip`, attached to the
   [1.0 release](https://github.com/megansquire/masc-benchmark/releases/tag/1.0).
   Unzip it in the repo root to get `logs/phase1_v4-conduct_v6_2026-10-29` (the
